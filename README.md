@@ -178,6 +178,6 @@ B.Tech CSE (AI & ML)
 
 University of Engineering & Management, Jaipur
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/AlokeshG
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: https://www.linkedin.com/in/alokesh-ghosh-890791264/
