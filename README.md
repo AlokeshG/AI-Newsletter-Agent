@@ -181,3 +181,5 @@ University of Engineering & Management, Jaipur
 GitHub: https://github.com/AlokeshG
 
 LinkedIn: https://www.linkedin.com/in/alokesh-ghosh-890791264/
+
+Vercel-app: https://ai-newsletter-agent-git-main-alokesh.vercel.app/
